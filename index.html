@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>?</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <section class="container">
+            <a href="#" class="logo">
+                <img src="https://img.icons8.com/?size=100&id=2802&format=png&color=12B886" alt="logo">
+            </a>
+
+            <div class="menu-btn" id="menu-btn">☰</div>
+
+            <nav class="navbar" id="navbar">
+                <a href="#">Home</a>
+                <a href="#about">Sobre</a>
+                <a href="#contato">Contato</a>
+                <a href="#endereco">Endereço</a>
+            </nav>
+
+            <div class="icons">
+                <img width="45" height="45"
+                    src="https://img.icons8.com/?size=100&id=pfUp8IrFaoWH&format=png&color=12B886">
+                <img width="28" height="28"
+                    src="https://img.icons8.com/?size=100&id=YRRhCXfA0Vd0&format=png&color=12B886">
+            </div>
+        </section>
+    </header>
+
+    <main class="container conteudo-desktop">
+        <div class="coluna-esquerda">
+            <div class="box-grande"></div>
+            <div class="box-medio"></div>
+        </div>
+
+        <div class="box-lateral"></div>
+    </main>
+
+    <!-- FOOTER QUE DEVE FICAR NO FINAL -->
+    <footer id="contato" class="footer">
+        <section class="container">
+            <h2>Contato</h2>
+
+            <div class="contato-info">
+                <p><strong>Instagram:</strong> @seu_instagram</p>
+                <p><strong>Email:</strong> seuemail@gmail.com</p>
+                <p><strong>Telefone:</strong> (11) 90000-0000</p>
+            </div>
+        </section>
+    </footer>
+
+    <script>
+        const btn = document.getElementById("menu-btn");
+        const nav = document.getElementById("navbar");
+
+        btn.onclick = () => {
+            nav.classList.toggle("active");
+        };
+    </script>
+
+</body>
+
+</html>
